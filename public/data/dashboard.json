@@ -1,15 +1,15 @@
 {
  "meta": {
   "source": "api",
-  "fetchedAt": "2026-12-03T22:21:23.845Z",
+  "fetchedAt": "2026-12-04T11:41:40.391Z",
   "asOf": "2026-12-04",
   "window": "2026.01 ~ 2026.12",
   "totals": {
-   "recall": 395,
+   "recall": 396,
    "action": 5076
   },
   "inWindow": {
-   "recall": 215,
+   "recall": 216,
    "action": 427,
    "closed": 1842,
    "actionAll": 2269
@@ -38,7 +38,7 @@
    {
     "name": "회수·판매중지 수신 건수",
     "ok": true,
-    "detail": "395 / 전체 395건",
+    "detail": "396 / 전체 396건",
     "hard": true
    },
    {
@@ -56,13 +56,13 @@
    {
     "name": "회수·판매중지 전일 대비",
     "ok": true,
-    "detail": "이전 394건 → 395건",
+    "detail": "이전 395건 → 396건",
     "hard": true
    },
    {
     "name": "회수·판매중지 최신성",
     "ok": true,
-    "detail": "최근 등록일 2026-12-03",
+    "detail": "최근 등록일 2026-12-04",
     "hard": false
    },
    {
@@ -92,7 +92,7 @@
    {
     "name": "행정처분 전일 대비",
     "ok": true,
-    "detail": "이전 5,052건 → 5,051건",
+    "detail": "이전 5,076건 → 5,051건",
     "hard": true
    },
    {
@@ -113,15 +113,15 @@
   ]
  },
  "kpis": {
-  "recall30": 26,
+  "recall30": 27,
   "recall30Prev": 36,
   "action30": 158,
   "action30Prev": 92,
   "closed30": 161,
-  "grade1_30": 8,
+  "grade1_30": 9,
   "stop30": 147,
   "new7": {
-   "recall": 7,
+   "recall": 8,
    "action": 59
   }
  },
@@ -194,7 +194,7 @@
   },
   {
    "m": "2026-12",
-   "recall": 6,
+   "recall": 7,
    "action": 24,
    "closed": 25
   }
@@ -225,11 +225,11 @@
    "n": 19
   },
   {
-   "name": "식품첨가물",
-   "n": 11
+   "name": "무신고·무등록",
+   "n": 12
   },
   {
-   "name": "무신고·무등록",
+   "name": "식품첨가물",
    "n": 11
   },
   {
@@ -248,7 +248,7 @@
   },
   {
    "name": "1등급",
-   "n": 58
+   "n": 59
   },
   {
    "name": "2등급",
@@ -452,8 +452,18 @@
   "today": "2026-12-04",
   "recall": {
    "date": "2026-12-04",
-   "total": 2,
+   "total": 3,
    "rows": [
+    {
+     "id": "98f1e0e03dde",
+     "date": "2026-12-04",
+     "product": "냉동 브로콜리믹스(Frozen Broccoli mix)",
+     "company": "조이글로벌",
+     "reason": "무신고 소분판매",
+     "grade": "1등급",
+     "seq": "3000238270",
+     "hyg": null
+    },
     {
      "id": "2853f73e7f00",
      "date": "2026-12-03",
@@ -575,8 +585,8 @@
  "changes": [
   {
    "date": "2026-12-04",
-   "recall": 2,
-   "action": 47
+   "recall": 1,
+   "action": 0
   },
   {
    "date": "2026-12-03",
@@ -646,6 +656,23 @@
  ],
  "recent": {
   "recall": [
+   {
+    "id": "98f1e0e03dde",
+    "seq": "3000238270",
+    "date": "2026-12-04",
+    "product": "냉동 브로콜리믹스(Frozen Broccoli mix)",
+    "company": "조이글로벌",
+    "reason": "무신고 소분판매",
+    "cat": "무신고·무등록",
+    "hyg": null,
+    "grade": "1등급",
+    "type": "과.채가공품",
+    "expiry": "(소비기한) 제조일로부터 36개월",
+    "made": "(제조일자)2026-03-12~2026-09-22",
+    "barcode": "8809802601802",
+    "reportNo": null,
+    "firstSeen": "2026-12-04"
+   },
    {
     "id": "2853f73e7f00",
     "seq": "3000238196",
@@ -1646,23 +1673,6 @@
     "expiry": "(소비기한) 2031.8.13",
     "made": "(제조일자) 2026.8.14",
     "barcode": null,
-    "reportNo": null,
-    "firstSeen": null
-   },
-   {
-    "id": "c592dbc5bb95",
-    "seq": "3000235620",
-    "date": "2026-10-08",
-    "product": "캐모마일(침출차)",
-    "company": "주식회사 신영허브",
-    "reason": "잔류농약 기준 초과",
-    "cat": "잔류농약·동물용의약품",
-    "hyg": null,
-    "grade": "2등급",
-    "type": "캐모마일",
-    "expiry": "(소비기한) 2028.2.1",
-    "made": null,
-    "barcode": "R229632780001",
     "reportNo": null,
     "firstSeen": null
    }
